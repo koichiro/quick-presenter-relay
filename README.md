@@ -1,7 +1,7 @@
 # Quick Presenter Relay
 
-Version `1.0.2` implements Relay Protocol v1. It includes a single-process Node
-self-hosted runtime, a portable room core and a shared mobile audience browser.
+Quick Presenter Relay implements Relay Protocol v1 with a single-process Node
+runtime, a portable room core and a shared mobile audience browser.
 Package versions, wire version and the extension API version are independent.
 The extension SDK retains its explicitly versioned `1-draft.1` contract.
 
@@ -34,7 +34,7 @@ Create an owner-only server configuration as described in
 [the self-hosted guide](docs/SELF_HOSTED.md), then install and run the CLI:
 
 ```sh
-npm install --global quick-presenter-relay@1.0.2
+npm install --global quick-presenter-relay
 quick-presenter-relay /absolute/path/to/server.json --qp-config /absolute/path/to/new-client.toml
 ```
 
@@ -97,7 +97,7 @@ npm run pack:web
 
 The standalone consumer test verifies the installed tarball, exported asset paths,
 byte identity with tested source, Apache-2.0 notices and internal-path isolation.
-Install the published package with `npm install quick-presenter-audience-web@1.0.2`.
+Install the published package with `npm install quick-presenter-audience-web`.
 See the [package README](packages/audience-web/README.md).
 
 ## Self-hosted runtime
@@ -139,7 +139,9 @@ Release validation and package boundaries are documented in [RELEASING.md](docs/
 
 ## Releases and dependency updates
 
-All three packages use version `1.0.2` and Apache-2.0 with preserved notices.
+The three npm packages are released together at the same version under Apache-2.0.
+See [GitHub releases](https://github.com/koichiro/quick-presenter-relay/releases) for
+available versions and release notes.
 The [release workflow](docs/RELEASING.md) verifies a tagged source and produces
 standalone npm tarballs. Publishing is an explicit operation, separate from CI.
 
