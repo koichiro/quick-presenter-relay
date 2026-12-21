@@ -6,8 +6,7 @@ export type Decision =
   | { api_version: typeof extensionVersion; outcome: "allow" }
   | { api_version: typeof extensionVersion; outcome: "deny"; reason: string };
 export type Admission =
-  | { outcome: "allow" | "policy_unavailable" }
-  | { outcome: "deny"; reason: string };
+  { outcome: "allow" | "policy_unavailable" } | { outcome: "deny"; reason: string };
 export interface BaseContext {
   readonly operationId: string;
   readonly policyRevision: string;
@@ -41,12 +40,7 @@ export interface Contexts {
 export type AdmissionHook = "beforeRoomCreate" | "beforeAudienceJoin" | "beforeEventForward";
 export type NotificationHook = "onDisconnect" | "onRoomEnd";
 export type JsonValue =
-  | null
-  | boolean
-  | number
-  | string
-  | JsonValue[]
-  | { [key: string]: JsonValue };
+  null | boolean | number | string | JsonValue[] | { [key: string]: JsonValue };
 export interface PolicyState {
   get(key: string): Promise<JsonValue | undefined>;
   set(key: string, value: JsonValue): Promise<void>;

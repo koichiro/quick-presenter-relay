@@ -6,8 +6,7 @@ import { normalizeBody } from "./text.mjs";
 export type Role = "presenter" | "audience";
 export type Wire = Record<string, unknown>;
 export type Payload =
-  | { type: "reaction"; kind: string }
-  | { type: "comment"; body: string; handle: string };
+  { type: "reaction"; kind: string } | { type: "comment"; body: string; handle: string };
 export type Input =
   | ({ request_id: string } & Payload)
   | { type: "display"; presenter_epoch: string; display_epoch: string; paused: boolean }
