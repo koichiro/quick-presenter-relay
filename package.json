@@ -1,6 +1,6 @@
 {
   "name": "quick-presenter-relay",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": false,
   "license": "Apache-2.0",
   "type": "module",
@@ -36,8 +36,8 @@
   "dependencies": {
     "ajv": "8.20.0",
     "ws": "8.23.4",
-    "quick-presenter-relay-core": "1.0.3",
-    "quick-presenter-audience-web": "1.0.3"
+    "quick-presenter-relay-core": "1.0.4",
+    "quick-presenter-audience-web": "1.0.4"
   },
   "overrides": {
     "test-exclude": {
