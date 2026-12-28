@@ -485,7 +485,7 @@ test("exported join page supplies Anonymous and the shared keyboard/status wordi
   );
   for (const text of [
     'value="Anonymous"',
-    "Enter to send · Shift+Enter for a new line",
+    '<p id="comment-help">Use Send to post your comment.</p>',
     "Send a reaction to the presenter.",
     ">Quick Presenter</h1>",
     ">Send</button>",
